@@ -50,6 +50,9 @@
     display: inline-block; margin-top: 10px; padding: 4px 10px; border-radius: 8px; background: var(--yellow);
     border: 3px solid var(--ink); font: italic 800 13px/1.2 "Bold", sans-serif; text-transform: uppercase;
   }
+  .status.store { color: var(--ink); text-decoration: none; box-shadow: 0 4px 0 rgba(11, 27, 58, 0.35); }
+  .status.store::after { content: " →"; }
+  .status.store:hover, .status.store:focus-visible { background: #fff; }
   .play {
     display: inline-block; margin-top: 10px; padding: 4px 10px; border-radius: 8px; background: var(--ink); color: #fff;
     border: 3px solid var(--ink); font: italic 800 13px/1.2 "Bold", sans-serif; text-transform: uppercase; text-decoration: none;
@@ -103,7 +106,7 @@
       <circle cx="23.6" cy="27" r="5.4" fill="#fff" stroke="#0b1b3a" stroke-width="3"/><circle cx="30" cy="38.2" r="4.9" fill="#fff" stroke="#0b1b3a" stroke-width="3"/><circle cx="40.6" cy="45.6" r="4.4" fill="#fff" stroke="#0b1b3a" stroke-width="3"/><circle cx="50.5" cy="55" r="3.9" fill="#fff" stroke="#0b1b3a" stroke-width="3"/></svg></div>
         <div>
           <h3>SwayBone</h3>
-          <p>Spring bones for hair, skirts and tails that move the same at any frame rate, with a live preview in the editor.</p>
+          <p>Spring bones for hair and skirts that move the same at any frame rate, with a live preview in the editor.</p>
           <span class="status">Coming soon to the Unity Asset Store</span>
         </div>
       </article>
@@ -142,7 +145,7 @@
         <div>
           <h3>WarpStack</h3>
           <p>A stack of mesh deformers (bend, twist, wave, jelly and more) with live editor preview and scene handles.</p>
-          <span class="status">Coming soon to the Unity Asset Store</span>
+          <a class="status store" href="https://assetstore.unity.com/packages/tools/modeling/warpstack-mesh-deformers-you-can-stack-430186">Get it on the Unity Asset Store</a>
         </div>
       </article>
       <article class="card">
